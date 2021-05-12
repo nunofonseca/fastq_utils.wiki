@@ -17,7 +17,8 @@ The following checks are performed on each sequence:
 - Raw Sequence Line
        - Minimum length: 1
        - Maximum length: 1M
-       - Allowable characters: A C T G N a c t g n 0 1 2 3 
+       - Allowable characters: A C T G U N a c t g u n 0 1 2 3 
+            - U and T are mutually exclusive
 
 - Plus Line
        - Must exist
